@@ -1,0 +1,263 @@
+*------------------------------------------------------------*
+User:                student
+Date:                December 18, 2024
+Time:                16:42:36
+*------------------------------------------------------------*
+* Training Output
+*------------------------------------------------------------*
+ 
+ 
+ 
+ 
+Variable Summary
+ 
+          Measurement    Frequency
+ Role        Level         Count
+ 
+TARGET      BINARY           1
+ 
+ 
+ 
+ 
+ 
+                                                                                     BINNED_KS_
+                                                            _KS_PROB_                   PROB_
+Obs    TARGET    TARGETLABEL    _AUR_    _GINI_      KS       CUTOFF     _KS_BIN_      CUTOFF
+ 
+ 1     target                   0.714     0.427    0.304      0.493        0.303        0.504
+ 
+ 
+ 
+ 
+ 
+                                                               _VKS_              _VBINNED_
+                                                               PROB_     _VKS_     KS_PROB_
+Obs    TARGET    TARGETLABEL    _VAUR_    _VGINI_     VKS     CUTOFF_     BIN_     CUTOFF_
+ 
+ 1     target                    0.709     0.417     0.297     0.507     0.295      0.507
+ 
+ 
+ 
+ 
+ 
+                                                                                     BINNED_KS_
+                                                            _KS_PROB_                   PROB_
+Obs    TARGET    TARGETLABEL    _AUR_    _GINI_      KS       CUTOFF     _KS_BIN_      CUTOFF
+ 
+ 1     target                   0.724     0.448    0.324      0.474        0.323        0.502
+ 
+ 
+ 
+ 
+ 
+                                                               _VKS_              _VBINNED_
+                                                               PROB_     _VKS_     KS_PROB_
+Obs    TARGET    TARGETLABEL    _VAUR_    _VGINI_     VKS     CUTOFF_     BIN_     CUTOFF_
+ 
+ 1     target                    0.698     0.396     0.304     0.474     0.303      0.528
+ 
+ 
+ 
+ 
+ 
+                                                                                     BINNED_KS_
+                                                            _KS_PROB_                   PROB_
+Obs    TARGET    TARGETLABEL    _AUR_    _GINI_      KS       CUTOFF     _KS_BIN_      CUTOFF
+ 
+ 1     target                   0.726     0.452    0.332      0.477        0.33         0.54
+ 
+ 
+ 
+ 
+ 
+                                                               _VKS_              _VBINNED_
+                                                               PROB_     _VKS_     KS_PROB_
+Obs    TARGET    TARGETLABEL    _VAUR_    _VGINI_     VKS     CUTOFF_     BIN_     CUTOFF_
+ 
+ 1     target                     0.7       0.4      0.294     0.477     0.291       0.54
+ 
+ 
+ 
+ 
+ 
+                                                                                     BINNED_KS_
+                                                            _KS_PROB_                   PROB_
+Obs    TARGET    TARGETLABEL    _AUR_    _GINI_      KS       CUTOFF     _KS_BIN_      CUTOFF
+ 
+ 1     target                   0.693     0.386    0.279       0.49        0.278        0.508
+ 
+ 
+ 
+ 
+ 
+                                                               _VKS_              _VBINNED_
+                                                               PROB_     _VKS_     KS_PROB_
+Obs    TARGET    TARGETLABEL    _VAUR_    _VGINI_     VKS     CUTOFF_     BIN_     CUTOFF_
+ 
+ 1     target                    0.679     0.359     0.262      0.49      0.26      0.508
+ 
+ 
+ 
+ 
+ 
+                                                                                     BINNED_KS_
+                                                            _KS_PROB_                   PROB_
+Obs    TARGET    TARGETLABEL    _AUR_    _GINI_      KS       CUTOFF     _KS_BIN_      CUTOFF
+ 
+ 1     target                   0.716     0.432    0.305      0.488        0.303        0.503
+ 
+ 
+ 
+ 
+ 
+                                                               _VKS_              _VBINNED_
+                                                               PROB_     _VKS_     KS_PROB_
+Obs    TARGET    TARGETLABEL    _VAUR_    _VGINI_     VKS     CUTOFF_     BIN_     CUTOFF_
+ 
+ 1     target                    0.71       0.42     0.298     0.517     0.296      0.526
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fit Statistics
+Model Selection based on Valid: Misclassification Rate (_VMISC_)
+ 
+                                                              Train:                          Valid:
+                                              Valid:         Average          Train:         Average
+Selected    Model         Model         Misclassification    Squared    Misclassification    Squared
+ Model       Node      Description             Rate           Error            Rate           Error
+ 
+   Y        Tree      Entropy Tree           0.34809         0.21079         0.33772         0.22109
+            Reg2      Regression             0.35227         0.21556         0.35009         0.21657
+            Tree3     Entropy-lasso          0.35287         0.21075         0.33413         0.21933
+            Neural    Neural Network         0.35387         0.21371         0.35049         0.21559
+            Tree5     Forward-Chi            0.36902         0.22074         0.36059         0.22469
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fit Statistics Table
+Target: target
+ 
+Data Role=Train
+ 
+Statistics                                                            Tree        Reg2       Tree3      Neural       Tree5
+ 
+Train: Bin-Based Two-Way Kolmogorov-Smirnov Probability Cutoff        0.50        0.50        0.54        0.50        0.51
+Train: Kolmogorov-Smirnov Statistic                                   0.32        0.30        0.33        0.31        0.28
+Train: Akaike's Information Criterion                                  .      18679.88         .      18523.95         .
+Train: Average Squared Error                                          0.21        0.22        0.21        0.21        0.22
+Train: Roc Index                                                      0.72        0.71        0.73        0.72        0.69
+Train: Average Error Function                                          .          0.62         .          0.61         .
+Train: Cumulative Percent Captured Response                          15.90       16.49       17.12       17.04       15.26
+Train: Percent Captured Response                                      7.83        7.84        8.28        7.96        7.62
+Selection Criterion: Valid: Misclassification Rate                    0.35        0.35        0.35        0.35        0.37
+Train: Degrees of Freedom for Error                                    .      15037.00         .      15023.00         .
+Train: Model Degrees of Freedom                                        .          5.00         .         19.00         .
+Train: Total Degrees of Freedom                                   15042.00    15042.00    15042.00    15042.00    15042.00
+Train: Divisor for ASE                                            30084.00    30084.00    30084.00    30084.00    30084.00
+Train: Error Function                                                  .      18669.88         .      18485.95         .
+Train: Final Prediction Error                                          .          0.22         .          0.21         .
+Train: Gain                                                          58.93       64.85       71.11       70.31       52.48
+Train: Gini Coefficient                                               0.45        0.43        0.45        0.43        0.39
+Train: Bin-Based Two-Way Kolmogorov-Smirnov Statistic                 0.32        0.30        0.33        0.30        0.28
+Train: Kolmogorov-Smirnov Probability Cutoff                          0.47        0.49        0.48        0.49        0.49
+Train: Cumulative Lift                                                1.59        1.65        1.71        1.70        1.52
+Train: Lift                                                           1.57        1.57        1.66        1.59        1.52
+Train: Maximum Absolute Error                                         0.93        0.99        0.98        0.95        0.89
+Train: Misclassification Rate                                         0.34        0.35        0.33        0.35        0.36
+Train: Mean Square Error                                               .          0.22         .          0.21         .
+Train: Sum of Frequencies                                         15042.00    15042.00    15042.00    15042.00    15042.00
+Train: Number of Estimate Weights                                      .          5.00         .         19.00         .
+Train: Root Average Sum of Squares                                    0.46        0.46        0.46        0.46        0.47
+Train: Cumulative Percent Response                                   79.24       82.19       85.31       84.92       76.03
+Train: Percent Response                                              78.08       78.19       82.54       79.39       75.95
+Train: Root Final Prediction Error                                     .          0.46         .          0.46         .
+Train: Root Mean Squared Error                                         .          0.46         .          0.46         .
+Train: Schwarz's Bayesian Criterion                                    .      18717.98         .      18668.70         .
+Train: Sum of Squared Errors                                       6341.29     6484.89     6340.17     6429.21     6640.77
+Train: Sum of Case Weights Times Freq                                  .      30084.00         .      30084.00         .
+Train: Number of Wrong Classifications                                 .           .           .       5272.00         .
+ 
+ 
+Data Role=Valid
+ 
+Statistics                                                            Tree        Reg2       Tree3      Neural       Tree5
+ 
+Valid: Kolmogorov-Smirnov Statistic                                   0.30        0.30        0.29        0.30        0.26
+Valid: Average Squared Error                                          0.22        0.22        0.22        0.22        0.22
+Valid: Roc Index                                                      0.70        0.71        0.70        0.71        0.68
+Valid: Average Error Function                                          .          0.62         .          0.62         .
+Valid: Bin-Based Two-Way Kolmogorov-Smirnov Probability Cutoff        0.53        0.51        0.54        0.53        0.51
+Valid: Cumulative Percent Captured Response                          14.95       16.31       16.71       17.03       15.22
+Valid: Percent Captured Response                                      7.69        7.68        8.33        8.20        7.60
+Valid: Divisor for VASE                                           10032.00    10032.00    10032.00    10032.00    10032.00
+Valid: Error Function                                                  .       6231.57         .       6209.81         .
+Valid: Gain                                                          49.41       63.00       67.00       70.20       52.04
+Valid: Gini Coefficient                                               0.40        0.42        0.40        0.42        0.36
+Valid: Bin-Based Two-Way Kolmogorov-Smirnov Statistic                 0.30        0.30        0.29        0.30        0.26
+Valid: Kolmogorov-Smirnov Probability Cutoff                          0.47        0.51        0.48        0.52        0.49
+Valid: Cumulative Lift                                                1.49        1.63        1.67        1.70        1.52
+Valid: Lift                                                           1.54        1.53        1.66        1.64        1.52
+Valid: Maximum Absolute Error                                         1.00        0.95        1.00        0.94        0.81
+Valid: Misclassification Rate                                         0.35        0.35        0.35        0.35        0.37
+Valid: Mean Square Error                                               .          0.22         .          0.22         .
+Valid: Sum of Frequencies                                          5016.00     5016.00     5016.00     5016.00     5016.00
+Valid: Root Average Squared Error                                     0.47        0.47        0.47        0.46        0.47
+Valid: Cumulative Percent Response                                   74.50       81.27       83.27       84.86       75.81
+Valid: Percent Response                                              76.57       76.49       82.99       81.67       75.76
+Valid: Root Mean Square Error                                          .          0.47         .          0.46         .
+Valid: Sum of Square Errors                                        2218.01     2172.61     2200.31     2162.83     2254.14
+Valid: Sum of Case Weights Times Freq                                  .      10032.00         .      10032.00         .
+Valid: Number of Wrong Classifications                                 .           .           .       1775.00         .
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Event Classification Table
+Model Selection based on Valid: Misclassification Rate (_VMISC_)
+ 
+Model         Model         Data                  Target      False       True        False       True
+ Node      Description      Role        Target    Label     Negative    Negative    Positive    Positive
+ 
+Reg2      Regression        TRAIN       target                2720        4996        2546        4780
+Reg2      Regression        VALIDATE    target                 880        1628         887        1621
+Tree      Entropy Tree      TRAIN       target                2972        5434        2108        4528
+Tree      Entropy Tree      VALIDATE    target                 998        1767         748        1503
+Tree3     Entropy-lasso     TRAIN       target                2792        5308        2234        4708
+Tree3     Entropy-lasso     VALIDATE    target                 996        1741         774        1505
+Tree5     Forward-Chi       TRAIN       target                2538        4656        2886        4962
+Tree5     Forward-Chi       VALIDATE    target                 845        1509        1006        1656
+Neural    Neural Network    TRAIN       target                2768        5038        2504        4732
+Neural    Neural Network    VALIDATE    target                 906        1646         869        1595
+
+
+*------------------------------------------------------------*
+* Score Output
+*------------------------------------------------------------*
+
+
+*------------------------------------------------------------*
+* Report Output
+*------------------------------------------------------------*
